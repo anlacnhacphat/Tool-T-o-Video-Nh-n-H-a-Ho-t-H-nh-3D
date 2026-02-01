@@ -1,0 +1,5 @@
+{
+  "name": "Tool tạo video Nhân Hóa Hoạt Hình 3D",
+  "description": "A specialized tool to generate personified, viral text-to-video prompts for Veo3 using Google Gemini.",
+  "requestFramePermissions": []
+}
